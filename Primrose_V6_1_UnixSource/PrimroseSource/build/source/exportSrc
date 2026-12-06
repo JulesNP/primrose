@@ -1,0 +1,14 @@
+SOURCEDIR=`pwd`
+echo "running export from $SOURCEDIR"
+
+cd ../../../../minorGems
+git clone . $SOURCEDIR/minorGems
+rm -rf $SOURCEDIR/minorGems/.git
+
+cd $SOURCEDIR
+
+cd ../../../../Primrose
+git clone . $SOURCEDIR/PrimroseSource
+rm -rf $SOURCEDIR/PrimroseSource/.git
+
+cd $SOURCEDIR

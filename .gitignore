@@ -1,1 +1,9 @@
-Primrose_V6_1_UnixSource/
+# the original source is committed unchanged, except this prebuilt
+# third-party Windows library (SDL, not public domain; nothing uses it)
+Primrose_V6_1_UnixSource/PrimroseSource/build/win32/SDL.dll
+node_modules
+dist
+.env
+.DS_Store
+.serena/
+tools/golden-harness/build/

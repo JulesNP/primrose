@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.client.json",
+  "compilerOptions": {
+    "outDir": "../dist/types/client-test",
+    "tsBuildInfoFile": "../dist/types/client-test/tsconfig.tsbuildinfo",
+    "types": ["node"]
+  },
+  "include": ["../src/client/**/*"],
+  "exclude": [],
+  "references": [{ "path": "./tsconfig.shared.json" }]
+}

@@ -1,0 +1,13 @@
+rm -r minorGems/ai
+rm -r minorGems/bench
+rm -r minorGems/doc
+rm -r minorGems/examples
+rm -r minorGems/protocol
+rm -r minorGems/sound
+rm -r minorGems/ui
+
+
+
+rm -r PrimroseSource/documentation/html
+rm -r PrimroseSource/documentation/artwork
+rm -r PrimroseSource/documentation/press
